@@ -1,0 +1,8 @@
+# Yoshi mug detection - single class
+# Set 'path' to the absolute location of this Dataset folder on your machine.
+path: /path/to/Dataset
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: yoshi_mug
