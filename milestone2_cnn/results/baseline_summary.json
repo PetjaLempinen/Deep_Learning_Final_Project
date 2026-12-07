@@ -1,0 +1,33 @@
+{
+  "epochs": 30,
+  "img_size": [
+    128,
+    128
+  ],
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "seed": 42,
+  "trainable_params": 765249,
+  "final_train_acc": 1.0,
+  "final_val_acc": 0.9666666388511658,
+  "final_train_loss": 0.0003766459703911096,
+  "final_val_loss": 0.39989373087882996,
+  "final_acc_gap": 0.03333336114883423,
+  "best_val_acc": 0.9666666388511658,
+  "best_val_acc_epoch": 11,
+  "min_val_loss": 0.13559962809085846,
+  "min_val_loss_epoch": 14,
+  "val_loss_increase_after_min": 0.2642941027879715,
+  "val_majority_class_acc": 0.5,
+  "versions": {
+    "python": "3.12.10",
+    "tensorflow": "2.22.0",
+    "keras": "3.16.0",
+    "numpy": "2.5.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "gpu": "none (CPU)"
+  },
+  "auto_diagnosis": [
+    "Val loss min at epoch 14, then rises -> OVERFITTING after ~epoch 14"
+  ]
+}
