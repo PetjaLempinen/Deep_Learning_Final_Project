@@ -1,0 +1,9 @@
+# Shared environment (Python 3.10–3.12; TensorFlow does not support 3.14 yet)
+tensorflow>=2.16
+numpy
+pandas
+matplotlib
+scikit-learn
+pillow
+ultralytics
+jupyter

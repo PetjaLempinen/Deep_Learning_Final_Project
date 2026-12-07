@@ -1,0 +1,23 @@
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Original full-resolution photos (share via the dataset ZIP / shared drive instead)
+data/raw/**/*.jpg
+data/raw/**/*.jpeg
+data/raw/**/*.png
+data/raw/**/*.heic
+
+# Training scratch output
+milestone2_cnn/models/checkpoints/
+milestone3_yolo/runs/
+*.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
