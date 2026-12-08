@@ -6,22 +6,6 @@ Builds the shared train/val/test split and both dataset layouts from:
   * the YOLO label export         (makesense.ai / CVAT, labels/*.txt)
   * manifest.csv                  (file, session, label, ...)
 
-Split rules (from the project brief):
-  * split BEFORE any augmentation, ~70 / 15 / 15
-  * whole photo sessions stay in one split (no near-duplicate leakage);
-    sessions taken in the same place at the same time can be merged into one
-    group with --merge (we merge s01 and s02: same table, same day)
-  * positive / negative ratio preserved (every session is 5 pos + 5 neg)
-  * identical membership for the CNN and for YOLO
-
-Outputs (under --out):
-  Dataset/images/{train,val,test}/*.jpg
-  Dataset/labels/{train,val,test}/*.txt   (empty .txt for negatives)
-  Dataset/data.yaml
-  Classification/{train,val,test}/{Target_Absent,Target_Present}/*.jpg
-  split.csv          file, session, group, split, label, n_boxes
-  split_counts.csv   positives / negatives per split
-
 Usage:
   python build_dataset.py --images clean/images --labels export/labels/train \
       --manifest clean/manifest.csv --out final --seed 42 --merge s01,s02 \

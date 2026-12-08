@@ -4,22 +4,6 @@ prep_photos.py - Step 1 of the dataset pipeline (Member 1).
 Takes the raw phone photos, sorted into session folders, and produces clean,
 consistently named images ready for CVAT annotation.
 
-Input layout A - photos already renamed (any folders under --raw):
-
-    raw/
-      s01_pos01.jpg  s01_neg01.jpg  s02_pos01.png ...
-
-Input layout B - original photos sorted into folders:
-
-    raw/
-      s01_table/
-        pos/   <- photos WITH the Yoshi mug
-        neg/   <- photos WITHOUT it
-      s02_rug/
-        pos/
-        neg/
-      ...
-
 What the script does for every photo:
   1. Applies the phone's EXIF rotation, so the image is stored upright
      (otherwise CVAT and YOLO can disagree about orientation -> wrong boxes).
@@ -29,12 +13,6 @@ What the script does for every photo:
   5. Writes manifest.csv (new name, session, label, original file name).
   6. Flags near-duplicate pairs in duplicates.csv using a perceptual hash
      (it does NOT delete anything - you look and decide).
-
-Videos (.mov/.mp4, e.g. Live Photo clips) are skipped and listed.
-
-Usage:
-    python prep_photos.py --raw raw --out clean
-    python prep_photos.py --raw raw --out clean --max-side 1280 --dup-threshold 6
 """
 
 import argparse
