@@ -1,0 +1,7 @@
+# Yoshi mug detection - single class
+path: "C:/Users/valtt/Desktop/deep learning final presentation/Deep_Learning_Final_Project/data/Dataset"
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: yoshi_mug

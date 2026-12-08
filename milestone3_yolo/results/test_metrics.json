@@ -1,0 +1,12 @@
+{
+  "model": "yolo11n (fine-tuned from yolo11n.pt)",
+  "split": "test",
+  "precision": 0.8790261767922983,
+  "recall": 1.0,
+  "mAP50": 0.9918462434478739,
+  "mAP50-95": 0.6514535159994611,
+  "imgsz": 640,
+  "conf": 0.001,
+  "iou": 0.7,
+  "ultralytics": "8.4.230"
+}
