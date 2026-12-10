@@ -1,0 +1,38 @@
+{
+  "final_model": "smaller_head",
+  "settings": {
+    "head": "gap"
+  },
+  "seed": 42,
+  "image_size": [
+    128,
+    128
+  ],
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "callbacks": "EarlyStopping(val_loss, patience=12, start_from_epoch=10, restore_best_weights) + ModelCheckpoint(val_loss, best only)",
+  "best_epoch": 65,
+  "validation": {
+    "accuracy": 1.0,
+    "loss": 0.012201356701552868
+  },
+  "test": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "TN": 15,
+    "FP": 0,
+    "FN": 0,
+    "TP": 15
+  },
+  "versions": {
+    "python": "3.13.0",
+    "tensorflow": "2.22.0",
+    "keras": "3.16.0",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "device": "CPU"
+  }
+}

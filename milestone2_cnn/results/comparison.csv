@@ -1,0 +1,10 @@
+experiment,best_epoch,epochs_run,train_acc,val_acc,val_loss,params,changes,gap (train-val acc)
+baseline (Member 2),30,30,1.0,0.967,0.4,765249,0,0.033
+baseline_es,18,30,0.969,0.967,0.11,765249,0,0.002
+augmentation,52,64,0.913,0.967,0.079,765249,1,-0.054
+dropout,26,38,0.962,0.967,0.136,765249,1,-0.004
+l2,16,28,0.988,0.967,0.143,765249,1,0.021
+smaller_head,65,77,0.981,1.0,0.012,249153,1,-0.019
+smaller_head_aug,94,100,0.931,0.967,0.079,249153,2,-0.035
+smaller_head_lr3e-4,91,100,1.0,1.0,0.012,249153,2,0.0
+smaller_head_bs32,89,100,1.0,1.0,0.002,249153,2,0.0

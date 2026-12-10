@@ -1,4 +1,4 @@
-# Shared environment (Python 3.10–3.12; TensorFlow does not support 3.14 yet)
+# Shared environment (Python 3.10–3.13; TensorFlow does not support 3.14 yet). CNN notebooks tested on 3.13.0 + TF 2.22.0
 tensorflow>=2.16
 numpy
 pandas
